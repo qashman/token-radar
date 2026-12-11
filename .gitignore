@@ -3,3 +3,8 @@ input/
 kit.tar
 .makefun/
 node_modules/
+board.json
+data.js
+dossier.json
+package.json
+package-lock.json
