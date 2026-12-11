@@ -1,10 +1,9 @@
 ﻿token-radar-01-kit/
 input/
-kit.tar
+*.tar
+*.tar.gz
 .makefun/
 node_modules/
 board.json
 data.js
 dossier.json
-package.json
-package-lock.json
